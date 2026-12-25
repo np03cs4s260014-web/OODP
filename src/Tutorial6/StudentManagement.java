@@ -14,16 +14,27 @@ public class StudentManagement {
 		addStudent("Bishnu");
 		
 		displayInfo();
+		
+		searchStudent("Naresh");
+	
 	}
 	public static void addStudent(String name) {
 		
 		students.add(name);
-		System.out.println(name + ":added successfully.");
+		System.out.println(name + "added successfully.");
 	}
 		public static void displayInfo() {
 			System.out.println("Student list:");
 			for(String student: students) {
 				System.out.println(student);
+			}
+		}
+		public static void searchStudent(String name) {
+			if (students.contains(name)) {
+				System.out.println(name + "found");
+			}
+			else {
+				System.out.println(name + "not found");
 			}
 		}
 }
