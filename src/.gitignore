@@ -1,0 +1,10 @@
+## Compiled file
+bin/
+*.class
+
+## Temporary file
+.metadata/
+
+## Operating system files
+.DS_store
+Thumps.db
